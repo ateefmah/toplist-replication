@@ -1,0 +1,38 @@
+MATCH     ip2asn-v4.tsv.gz                         iptoasn, Last-Modified 2026-11-01
+MATCH     maj_20180509000009.csv                   Nov-2026 analysis input
+MATCH     maj_20180510000012.csv                   Nov-2026 analysis input
+MATCH     maj_20180512000013.csv                   Nov-2026 analysis input
+MATCH     maj_20240921000929.csv                   Nov-2026 analysis input
+MATCH     maj_20261020160743.csv                   Nov-2026 analysis input
+MATCH     majestic_2026-10-20.parquet              OpenINTEL
+MATCH     majestic_2026-11-15.parquet              OpenINTEL (final verified copy)
+MISSING   majestic_frozen_2026-11-15.csv           Nov-2026 analysis input
+MATCH     tranco_2024-08-25.parquet                OpenINTEL
+MATCH     tranco_2026-10-16.parquet                OpenINTEL
+MATCH     tranco_2026-11-14.parquet                OpenINTEL (final verified copy)
+MATCH     tranco_64VVX.csv                         Nov-2026 analysis input
+MATCH     tranco_66W3X.csv                         Nov-2026 analysis input
+MATCH     tranco_93VP2.csv                         Nov-2026 analysis input
+MATCH     tranco_947V2.csv                         Nov-2026 analysis input
+MATCH     tranco_JZWZY.csv                         Nov-2026 analysis input
+MATCH     tranco_RJYY.csv                          Nov-2026 analysis input
+MATCH     tranco_RNVW.csv                          Nov-2026 analysis input
+MATCH     tranco_V9K5N.csv                         Nov-2026 analysis input
+MATCH     tranco_Y8JGG.csv                         Nov-2026 analysis input
+MISSING   tranco_frozen_daily_zip.zip              Nov-2026 analysis input
+MATCH     umb_20180514010002.zip                   Nov-2026 analysis input
+MATCH     umb_20240729194119.zip                   Nov-2026 analysis input
+MATCH     umb_20240921000859.zip                   Nov-2026 analysis input
+MATCH     umb_20250311233838.zip                   Nov-2026 analysis input
+MATCH     umb_20250312183128.zip                   Nov-2026 analysis input
+MATCH     umb_20251231081148.zip                   Nov-2026 analysis input
+MATCH     umb_20260101232914.zip                   Nov-2026 analysis input
+MATCH     umb_20261022105246.zip                   Nov-2026 analysis input
+MATCH     umb_dated_2018-01-10.zip                 Nov-2026 analysis input
+MATCH     umb_dated_2018-01-11.zip                 Nov-2026 analysis input
+MATCH     umbrella_2024-07-29.parquet              OpenINTEL (final verified copy)
+MATCH     umbrella_2024-09-20.parquet              OpenINTEL (final verified copy)
+MATCH     umbrella_2026-10-22.parquet              OpenINTEL
+MATCH     umbrella_2026-11-15.parquet              OpenINTEL (final verified copy)
+MISSING   umbrella_frozen_2026-11-16.zip           Nov-2026 analysis input
+{'MATCH': 34, 'DIFFERENT': 0, 'MISSING': 3}

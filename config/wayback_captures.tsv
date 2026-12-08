@@ -1,0 +1,17 @@
+local_name	effective_list_date	wayback_url
+umb_20240729194119.zip	2024-07-29	https://web.archive.org/web/20240729194119id_/http://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv.zip
+umb_20240921000859.zip	2024-09-20	https://web.archive.org/web/20240921000859id_/http://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv.zip
+umb_20180514010002.zip	2018-05-13	https://web.archive.org/web/20180514010002id_/http://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv.zip
+umb_dated_2018-01-10.zip	2018-01-10	https://web.archive.org/web/20250412055858id_/https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m-2018-01-10.csv.zip
+umb_dated_2018-01-11.zip	2018-01-11	https://web.archive.org/web/20250412054941id_/https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m-2018-01-11.csv.zip
+umb_20251231081148.zip	2025-12-31	https://web.archive.org/web/20251231081148id_/http://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv.zip
+umb_20260101232914.zip	2026-01-01	https://web.archive.org/web/20260101232914id_/http://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv.zip
+umb_20250311233838.zip	2025-03-11	https://web.archive.org/web/20250311233838id_/http://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv.zip
+umb_20250312183128.zip	2025-03-12	https://web.archive.org/web/20250312183128id_/http://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv.zip
+umb_20261022105246.zip	2026-10-22	https://web.archive.org/web/20261022105246id_/http://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv.zip
+maj_20240921000929.csv	2024-09-20	https://web.archive.org/web/20240921000929id_/http://downloads.majestic.com/majestic_million.csv
+maj_20180509000009.csv	2018-05-08	https://web.archive.org/web/20180509000009id_/http://downloads.majestic.com/majestic_million.csv
+maj_20180510000012.csv	2018-05-09	https://web.archive.org/web/20180510000012id_/http://downloads.majestic.com/majestic_million.csv
+maj_20180512000013.csv	2018-05-11	https://web.archive.org/web/20180512000013id_/http://downloads.majestic.com/majestic_million.csv
+maj_20261020160743.csv	2026-10-20	https://web.archive.org/web/20261020160743id_/https://downloads.majestic.com/majestic_million.csv
+ip2asn-v4.tsv.gz	2026-11-01	https://web.archive.org/web/20261103074003id_/https://iptoasn.com/data/ip2asn-v4.tsv.gz

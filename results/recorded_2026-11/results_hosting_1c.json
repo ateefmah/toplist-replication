@@ -1,0 +1,245 @@
+{
+ "M_churn": {
+  "resolved": 9416,
+  "iptoasn": {
+   "Hostinger": 5,
+   "Cloudflare": 2377,
+   "NameCheap": 5,
+   "OVH": 78,
+   "Hetzner": 102,
+   "Interserver": 3,
+   "Amazon": 1927,
+   "Contabo GmbH": 3,
+   "20I Limited": 0,
+   "WHG": 0
+  },
+  "oi_as_full": {
+   "Hostinger": 5,
+   "Cloudflare": 2378,
+   "NameCheap": 5,
+   "OVH": 78,
+   "Hetzner": 102,
+   "Interserver": 3,
+   "Amazon": 1927,
+   "Contabo GmbH": 3,
+   "20I Limited": 0,
+   "WHG": 0
+  }
+ },
+ "M_frozen": {
+  "resolved": 9417,
+  "iptoasn": {
+   "Hostinger": 7,
+   "Cloudflare": 2393,
+   "NameCheap": 3,
+   "OVH": 78,
+   "Hetzner": 105,
+   "Interserver": 3,
+   "Amazon": 1946,
+   "Contabo GmbH": 4,
+   "20I Limited": 0,
+   "WHG": 0
+  },
+  "oi_as_full": {
+   "Hostinger": 7,
+   "Cloudflare": 2395,
+   "NameCheap": 3,
+   "OVH": 78,
+   "Hetzner": 105,
+   "Interserver": 3,
+   "Amazon": 1946,
+   "Contabo GmbH": 4,
+   "20I Limited": 0,
+   "WHG": 0
+  }
+ },
+ "T_2024": {
+  "resolved": 8566,
+  "iptoasn": {
+   "Hostinger": 2,
+   "Cloudflare": 2143,
+   "NameCheap": 3,
+   "OVH": 90,
+   "Hetzner": 101,
+   "Interserver": 1,
+   "Amazon": 1715,
+   "Contabo GmbH": 0,
+   "20I Limited": 0,
+   "WHG": 1
+  },
+  "oi_as_full": {
+   "Hostinger": 4,
+   "Cloudflare": 2175,
+   "NameCheap": 3,
+   "OVH": 90,
+   "Hetzner": 101,
+   "Interserver": 1,
+   "Amazon": 1741,
+   "Contabo GmbH": 0,
+   "20I Limited": 0,
+   "WHG": 0
+  }
+ },
+ "T_churn": {
+  "resolved": 8380,
+  "iptoasn": {
+   "Hostinger": 4,
+   "Cloudflare": 2281,
+   "NameCheap": 4,
+   "OVH": 91,
+   "Hetzner": 64,
+   "Interserver": 4,
+   "Amazon": 1707,
+   "Contabo GmbH": 0,
+   "20I Limited": 0,
+   "WHG": 1
+  },
+  "oi_as_full": {
+   "Hostinger": 4,
+   "Cloudflare": 2282,
+   "NameCheap": 4,
+   "OVH": 91,
+   "Hetzner": 64,
+   "Interserver": 4,
+   "Amazon": 1706,
+   "Contabo GmbH": 0,
+   "20I Limited": 0,
+   "WHG": 1
+  }
+ },
+ "T_frozen": {
+  "resolved": 8401,
+  "iptoasn": {
+   "Hostinger": 4,
+   "Cloudflare": 2339,
+   "NameCheap": 3,
+   "OVH": 92,
+   "Hetzner": 71,
+   "Interserver": 3,
+   "Amazon": 1756,
+   "Contabo GmbH": 0,
+   "20I Limited": 0,
+   "WHG": 1
+  },
+  "oi_as_full": {
+   "Hostinger": 4,
+   "Cloudflare": 2340,
+   "NameCheap": 3,
+   "OVH": 92,
+   "Hetzner": 71,
+   "Interserver": 3,
+   "Amazon": 1756,
+   "Contabo GmbH": 0,
+   "20I Limited": 0,
+   "WHG": 1
+  }
+ },
+ "U_2024a": {
+  "resolved": 8001,
+  "iptoasn": {
+   "Hostinger": 0,
+   "Cloudflare": 472,
+   "NameCheap": 0,
+   "OVH": 32,
+   "Hetzner": 21,
+   "Interserver": 0,
+   "Amazon": 1741,
+   "Contabo GmbH": 0,
+   "20I Limited": 0,
+   "WHG": 1
+  },
+  "oi_as_full": {
+   "Hostinger": 0,
+   "Cloudflare": 452,
+   "NameCheap": 0,
+   "OVH": 32,
+   "Hetzner": 21,
+   "Interserver": 0,
+   "Amazon": 1771,
+   "Contabo GmbH": 0,
+   "20I Limited": 0,
+   "WHG": 0
+  }
+ },
+ "U_2024b": {
+  "resolved": 8177,
+  "iptoasn": {
+   "Hostinger": 0,
+   "Cloudflare": 558,
+   "NameCheap": 0,
+   "OVH": 30,
+   "Hetzner": 22,
+   "Interserver": 0,
+   "Amazon": 1951,
+   "Contabo GmbH": 0,
+   "20I Limited": 0,
+   "WHG": 1
+  },
+  "oi_as_full": {
+   "Hostinger": 0,
+   "Cloudflare": 552,
+   "NameCheap": 0,
+   "OVH": 30,
+   "Hetzner": 22,
+   "Interserver": 0,
+   "Amazon": 2009,
+   "Contabo GmbH": 0,
+   "20I Limited": 0,
+   "WHG": 0
+  }
+ },
+ "U_churn": {
+  "resolved": 7608,
+  "iptoasn": {
+   "Hostinger": 3,
+   "Cloudflare": 660,
+   "NameCheap": 1,
+   "OVH": 52,
+   "Hetzner": 16,
+   "Interserver": 0,
+   "Amazon": 1668,
+   "Contabo GmbH": 0,
+   "20I Limited": 0,
+   "WHG": 1
+  },
+  "oi_as_full": {
+   "Hostinger": 3,
+   "Cloudflare": 660,
+   "NameCheap": 1,
+   "OVH": 52,
+   "Hetzner": 16,
+   "Interserver": 0,
+   "Amazon": 1674,
+   "Contabo GmbH": 0,
+   "20I Limited": 0,
+   "WHG": 1
+  }
+ },
+ "U_frozen": {
+  "resolved": 7624,
+  "iptoasn": {
+   "Hostinger": 3,
+   "Cloudflare": 615,
+   "NameCheap": 1,
+   "OVH": 55,
+   "Hetzner": 16,
+   "Interserver": 0,
+   "Amazon": 1643,
+   "Contabo GmbH": 0,
+   "20I Limited": 0,
+   "WHG": 1
+  },
+  "oi_as_full": {
+   "Hostinger": 3,
+   "Cloudflare": 615,
+   "NameCheap": 1,
+   "OVH": 55,
+   "Hetzner": 16,
+   "Interserver": 0,
+   "Amazon": 1649,
+   "Contabo GmbH": 0,
+   "20I Limited": 0,
+   "WHG": 1
+  }
+ }
+}

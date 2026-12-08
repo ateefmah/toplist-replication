@@ -1,0 +1,13 @@
+## M_frozen  list=listsmajestic.csv  oi=majestic_2026-11-15  resolved(A in OpenINTEL)=9,417/10,000
+   provider        paper | iptoasn n (%/10K) | OI as_full n (%/10K)
+   Hostinger        1% |     7 ( 0.07%) |     7 ( 0.07%)
+   Cloudflare       2% | 2,393 (23.93%) | 2,395 (23.95%)
+   NameCheap        6% |     3 ( 0.03%) |     3 ( 0.03%)
+   OVH              1% |    78 ( 0.78%) |    78 ( 0.78%)
+   Hetzner          4% |   105 ( 1.05%) |   105 ( 1.05%)
+   Interserver      0% |     3 ( 0.03%) |     3 ( 0.03%)
+   Amazon           4% | 1,946 (19.46%) | 1,946 (19.46%)
+   Contabo GmbH     0% |     4 ( 0.04%) |     4 ( 0.04%)
+   20I Limited      0% |     0 ( 0.00%) |     0 ( 0.00%)
+   WHG              0% |     0 ( 0.00%) |     0 ( 0.00%)
+   TOTAL-10       ~16% | 4,539 (45.39%) | 4,541 (45.41%)

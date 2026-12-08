@@ -1,0 +1,42 @@
+{
+ "U_2024a": {
+  "resolved": 8001,
+  "iptoasn": {
+   "Hetzner": 21,
+   "other": 5722,
+   "Amazon": 1741,
+   "Cloudflare": 472,
+   "OVH": 32,
+   "unmapped": 12,
+   "WHG": 1
+  },
+  "oi_as_full": {
+   "Hetzner": 21,
+   "other": 5547,
+   "Amazon": 1771,
+   "Cloudflare": 452,
+   "unmapped": 178,
+   "OVH": 32
+  }
+ },
+ "U_2024b": {
+  "resolved": 8177,
+  "iptoasn": {
+   "other": 5611,
+   "Amazon": 1951,
+   "Cloudflare": 558,
+   "OVH": 30,
+   "Hetzner": 22,
+   "unmapped": 4,
+   "WHG": 1
+  },
+  "oi_as_full": {
+   "other": 5412,
+   "Amazon": 2009,
+   "Cloudflare": 552,
+   "OVH": 30,
+   "unmapped": 152,
+   "Hetzner": 22
+  }
+ }
+}

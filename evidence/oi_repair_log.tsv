@@ -1,0 +1,8 @@
+tag	url	finished_utc	listed_bytes	got_bytes	attempts	sha256	status
+tranco_2026-11-14	https://object.openintel.nl/openintel-public/fdns/basis=toplist/source=tranco/year=2026/month=11/day=14/part-00000-1d2c2268-bbc4-41c9-bbfb-d4009a0c3687-c000.gz.parquet	2026-11-16T03:53:47Z	442549583	442549583	1	0b68019cea92bd3517f2a7198d04185f2ae802c1ed2b8bff8587796d98850075	OK
+umbrella_2026-11-15	https://object.openintel.nl/openintel-public/fdns/basis=toplist/source=umbrella/year=2026/month=11/day=15/part-00000-8f7e9c5e-56ce-42f6-8806-72675b265f43-c000.gz.parquet	2026-11-16T03:54:01Z	252049422	252049422	1	2af966e0e1cf753410d68a69905400022a6c5c3b00eb29daf729470c8f4d0152	OK
+majestic_2026-11-15	https://object.openintel.nl/openintel-public/fdns/basis=toplist/source=majestic/year=2026/month=11/day=15/part-00000-7abece4d-b3aa-41f1-9248-cc4d2942ede5-c000.gz.parquet	2026-11-16T04:03:30Z	439914099	439914099	2	ac009b845a514a47a81c439f70118e0e07504e948375fefecbe9e5fffcbc0ac8	OK
+DONE
+umbrella_2024-07-29	https://object.openintel.nl/openintel-public/fdns/basis=toplist/source=umbrella/year=2024/month=07/day=29/part-00000-07d160ec-1d95-4512-8ff7-b6ef30cb3c26-c000-3d4024f1-83e0-4c81-a517-9daeb1085e75.gz.parquet	2026-11-16T04:12:53Z	217343121	217343121	4	455bb49c396b63641ede304865f5a9bbab86a2c468b4e05906eca11f4cb9d589	OK
+umbrella_2024-09-20	https://object.openintel.nl/openintel-public/fdns/basis=toplist/source=umbrella/year=2024/month=09/day=20/part-00000-182d4756-6d9c-4e1c-b477-79b1bfd5b0b4-c000-59d9249b-99a5-4d9f-bd38-46a44db63c04.gz.parquet	2026-11-16T04:14:54Z	229156415	229156415	2	be86244640ffa95e9f8c656e15402b3249c3dc6c4d9c09a859b71f19c0a028af	OK
+DONE

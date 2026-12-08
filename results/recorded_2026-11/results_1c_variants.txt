@@ -1,0 +1,7 @@
+paper (Table 2)                        Hostinger=1 Cloudflare=2 NameCheap=6 OVH=1 Hetzner=4 Interserver=0 Amazon=4 Contabo=0 20I=0 WHG=0 TOTAL~16
+baseline apex, majority, /10K          denom=10,000 Hostinger=0.02 Cloudflare=21.43 NameCheap=0.03 OVH=0.90 Hetzner=1.01 Interserver=0.01 Amazon=17.15 Contabo=0.00 20I=0.00 WHG=0.01  TOTAL=40.56
+V1 www name, majority, /10K            denom=10,000 Hostinger=0.03 Cloudflare=23.17 NameCheap=0.01 OVH=0.81 Hetzner=0.97 Interserver=0.01 Amazon=13.62 Contabo=0.00 20I=0.00 WHG=0.02  TOTAL=38.64
+V2 apex, majority, /resolved           denom= 8,566 Hostinger=0.02 Cloudflare=25.02 NameCheap=0.04 OVH=1.05 Hetzner=1.18 Interserver=0.01 Amazon=20.02 Contabo=0.00 20I=0.00 WHG=0.01  TOTAL=47.35
+V3 apex, any-IP counting, /10K         denom=10,000 Hostinger=0.02 Cloudflare=21.44 NameCheap=0.03 OVH=0.92 Hetzner=1.02 Interserver=0.01 Amazon=17.18 Contabo=0.00 20I=0.00 WHG=0.01  TOTAL=40.63
+V4 apex else www, majority, /10K       denom=10,000 Hostinger=0.03 Cloudflare=21.62 NameCheap=0.03 OVH=0.90 Hetzner=1.02 Interserver=0.01 Amazon=17.71 Contabo=0.00 20I=0.00 WHG=0.01  TOTAL=41.33
+V5 top 1K only, apex, majority         denom= 1,000 Hostinger=0.00 Cloudflare=9.70 NameCheap=0.10 OVH=0.50 Hetzner=0.30 Interserver=0.00 Amazon=17.00 Contabo=0.00 20I=0.00 WHG=0.00  TOTAL=27.60
