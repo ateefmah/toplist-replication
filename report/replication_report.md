@@ -321,6 +321,7 @@ Each cell shows value · tier · verdict · codes. `EXA` = EXACT, `APX` = APPROX
 | 4 | "Drive link 404" → evidence of release (2021–22) then withdrawal | Wayback CDX of the folder and subfolder. |
 | 5a–5c | reasons rewritten | **Correction:** revision 1 implied no scan data existed; Wayback holds the 2013–14 Rapid7 files (22.6 GB). Rapid7 gating verified. |
 | 6a/6b | reasons → codes | Google Domains sale verified. |
+| 3e quote; WeakDH, Heartbleed and Carlini locations | quote corrected; locations added | Verbatim check against the PDFs (2026-12-08): 3e had dropped "that are". The WeakDH 539,000-sites sentence is in §3.1, not §3.3 as in revision 1. |
 | Provenance: Majestic | list date 2026-11-16 → **2026-11-15** | Taken from Last-Modified. |
 
 ## Appendix A: availability evidence (step 3)

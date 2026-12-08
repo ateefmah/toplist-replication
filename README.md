@@ -80,7 +80,7 @@ mkdir -p data/papers_txt && for f in data/papers/*.pdf; do pdftotext "$f" "data/
 python3 verify/check_quotes.py data/papers_txt
 ```
 
-**Verified 2026-12-08:** every input was downloaded again from scratch, and each re-downloaded file was byte-identical to the November copy. Every result that could be recomputed came out identical, and none changed. See [`results/rerun_2026-12-08/VERIFICATION.md`](results/rerun_2026-12-08/VERIFICATION.md).
+**Verified 2026-12-08:** every input that can still be downloaded (34 of 37) was fetched again from scratch, and each was byte-identical to the November copy. Every result that could be recomputed came out identical, and none changed. All 43 quoted claims match the papers verbatim. See [`results/rerun_2026-12-08/VERIFICATION.md`](results/rerun_2026-12-08/VERIFICATION.md).
 
 **What cannot be re-run from scratch:**
 - **The frozen Umbrella (2026-11-16) and Majestic (2026-11-15) lists.** Both providers overwrite the same URL daily, Wayback has no capture of either day, and the original files were not kept. Their hashes are recorded, and every cell that needs them shows `SKIPPED` on a re-run. The frozen Tranco list is fine, because Tranco archives by ID (`JZWZY`).
