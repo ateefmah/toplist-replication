@@ -17,7 +17,7 @@ The other 14 claims can only be observed by contacting the sites, depend on data
 | 1c top-10K share on the 10 scam-heavy hosts (same) | ~16% | 42.69% · WEAKENS | 23.34% · WEAKENS | 45.39% · WEAKENS |
 | 3a `.com` share of list (Le Pochat et al., NDSS '19) | "almost half" | 42.30% · WEAKENS | 50.05% · HOLDS | 42.26% · WEAKENS |
 | 3b top-10 TLDs share (same) | > 73% | 66.69% · WEAKENS (PSL: 64.38%, REVERSES) | 82.89% · HOLDS | 74.40% · HOLDS (PSL: 70.88%, WEAKENS) |
-| 3c daily change (same) | < 0.6% / ~10% / ≤ 1% | **0.805% (30-day mean) · REVERSES** | 8.05% · WEAKENS | 1.34% · HOLDS |
+| 3c daily change (same) | "on average less than 0.6%" (Tranco) / "on average 10%" (Umbrella) / "usually … at most 1%" (Majestic) | **0.805% (30-day mean) · REVERSES** | 8.05% · WEAKENS | 1.34% · HOLDS |
 
 Every other claim is NOT RECOMPUTABLE, each with a reason code and evidence. These are WeakDH (CCS '15), GFWatch (USENIX Sec '21), Heartbleed (IMC '14), Carlini et al. (S&P '24), and Babylon's jQuery figure. The full per-claim write-up, including tiers, reason codes, the verdict tolerance, list-existence checks, churn and the evidence appendix, is in [`report/replication_report.md`](report/replication_report.md).
 
@@ -69,6 +69,16 @@ OPENINTEL_TERMS_ACCEPTED=yes ./run.sh
 4. Diffs the output against `results/recorded_2026-11/`.
 
 Results go to `results/rerun_<date>/`.
+
+To check that every quoted claim appears verbatim in its paper (needs `pdftotext`):
+
+```bash
+mkdir -p data/papers_txt && for f in data/papers/*.pdf; do pdftotext "$f" "data/papers_txt/$(basename "$f" .pdf).txt"; done
+```
+
+```bash
+python3 verify/check_quotes.py data/papers_txt
+```
 
 **Verified 2026-12-08:** every input was downloaded again from scratch, and each re-downloaded file was byte-identical to the November copy. Every result that could be recomputed came out identical, and none changed. See [`results/rerun_2026-12-08/VERIFICATION.md`](results/rerun_2026-12-08/VERIFICATION.md).
 

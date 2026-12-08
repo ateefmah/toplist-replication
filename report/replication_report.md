@@ -171,6 +171,11 @@ A Tranco single-provider custom list is **not possible without credentials**: th
 ### Paper 2: Adrian et al., CCS 2015 (2a 8.4% DHE_EXPORT; 2b 7%/7.8%; 2c 18%/17.9%; 2d 68.3%)
 
 The denominator is the ~539,000 HTTPS sites among the Alexa Top 1M, scanned in March 2015 (a single snapshot list plus a one-month scan window).
+- **Verbatim claims and locations (checked against the PDF):**
+  - **2a:** "this attack applies to 8.4% of Alexa Top Million HTTPS sites" (§1). "Of 539,000 HTTPS sites among Top 1M domains, we found that 68.3% supported DHE and 8.4% supported DHE_EXPORT" (§3.1). Also the Table 1 caption, and Table 3: 45,100 (8.4%).
+  - **2b:** "allowing us to compromise connections to 7% of Alexa Top Million HTTPS sites" (Abstract). "about 7.8% of HTTPS servers among Alexa Top Million domains" (§3, before §3.1).
+  - **2c:** "would allow passive eavesdropping on 18% of popular HTTPS sites" (Abstract). "17.9% of connections with Top 1M sites could be passively eavesdropped" (§4.3, Effects of a 1024-bit Break). Table 3: 98,500 (17.9%) for one group, 132,000 (24.0%) for ten.
+  - **2d:** "68.3% of Alexa Top 1M sites support DHE" (§4.3; also §3.1).
 - **Frozen lists, all four claims: NR `PROHIBITED_METHOD`, `GATED_DATA`.** Recomputing needs TLS handshakes with each site. Current third-party TLS data (Censys) needs an approved research-access application.
 - **Original date: NR.** Tranco and Umbrella: `LIST_DID_NOT_EXIST`. Majestic existed (2015-03-18 capture) but `UNPUBLISHED_DATA` and `EXPIRED_EVENT`:
   - No per-domain 2015 DHE results exist for any list I could reach.
@@ -219,7 +224,7 @@ The denominator is the ~539,000 HTTPS sites among the Alexa Top 1M, scanned in M
 **3d.** "Umbrella list only has 49% real sites" / "only 49% responded with status code 200" (§I, §III-D; crawl of 2018-05-11, a snapshot)
 - **NR `PROHIBITED_METHOD`, `EXPIRED_EVENT`.** It needs HTTP requests to the listed sites. No third-party dataset records the same per-list HTTP status outcome, including DNS failures.
 
-**3e.** "At 0.22% of its list, Majestic has the most sites flagged" (§III-E, Table I; GSB, 2018-05-31 snapshot)
+**3e.** "At 0.22% of its list, Majestic has the most sites that are flagged as potentially harmful" (§III-E, Table I; GSB, 2018-05-31 snapshot)
 - **NR `GATED_DATA`, `EXPIRED_EVENT`.** The Safe Browsing Lookup/Update API needs a Google account, a project and an API key. The 2018 flag state is not archived.
 
 **3f.** Alexa Certify "used by 1.06% of the top one million and 4% of the top 10 000 [19]" (§II-A)
@@ -240,6 +245,10 @@ The denominator is the ~539,000 HTTPS sites among the Alexa Top 1M, scanned in M
 
 ### Paper 5: Zhang et al., IMC 2014
 
+- **Verbatim claims and locations (checked against the PDF):**
+  - **5a:** "over 73% of vulnerable certificates had yet to be reissued" (Abstract). "The remaining 79,060 (73.3%) vulnerable certificates" out of "107,712 vulnerable certificates" (§4.3, Certificate Reissues).
+  - **5b:** "over 87% had yet to be revoked" (Abstract). "over 87% of all certificates we found to be vulnerable have yet to be revoked" (p. 11, discussing the reissue/revocation figure).
+  - **5c:** "The Leaf Set certificates cover 166,124 (16.6%) of the Alexa Top-1M domains", using "the Alexa Top-1M domains [2] as observed on April 28, 2014" (§3.2, Filtering Data).
 - **5a** ">73% … yet to be reissued" (79,060/107,712) and **5b** ">87% … yet to be revoked" are **NR `WRONG_POPULATION`, `EXPIRED_EVENT`** on all lists. The denominator is vulnerable certificates, measured to 2014-04-30.
 - **5c** "Leaf Set certificates cover 166,124 (16.6%) of the Alexa Top-1M domains". The list was a single snapshot (2014-04-28); certificates were accumulated from scans Oct 2013–Apr 2014.
   - **NR: `EXPIRED_EVENT` (all lists); `LIST_DID_NOT_EXIST` (Tranco, Umbrella).** Today's equivalent would need certificates served now, which is `PROHIBITED_METHOD`. Rapid7 Sonar's live archive is `GATED_DATA` (sign-in, existing accounts only, since 2022-02-10).
@@ -248,7 +257,8 @@ The denominator is the ~539,000 HTTPS sites among the Alexa Top 1M, scanned in M
 
 ### Paper 6: Carlini et al., S&P 2024
 
-- **6a** "0.01% of the LAION-400M or COYO-700M datasets for just $60 USD" and **6b** "0.1% of the images were hosted on expired domains" (COYO, 2022-08-30).
+- **6a** "we could have poisoned 0.01% of the LAION-400M or COYO-700M datasets for just $60 USD" (Abstract). Also "At least 0.01% of each dataset can be controlled for less that [sic] $60 USD per year" (§4.2, "Measuring the attack cost", Fig. 1) and the Table 1 caption.
+- **6b** "already 0.1% of the images were hosted on expired domains that cost fewer than $1,000 USD to purchase" (§4.2, "Datasets are vulnerable from day zero"; COYO, 2022-08-30).
 - ⚠ **Denominator:** dataset image URLs, with no top list involved.
 - **NR `WRONG_POPULATION`, `EXPIRED_EVENT`.** Expiry was measured in 2022, and prices came from Google Domains in July 2023. Google Domains has been sold: domains.google says all domains migrated to Squarespace by 2024-07-10.
 - No released per-domain data was found (GitHub search: 0 repositories; Zenodo: 0 records).
